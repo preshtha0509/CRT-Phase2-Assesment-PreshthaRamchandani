@@ -1,0 +1,14 @@
+@Component
+public class MyBean {
+public MyBean() {
+System.out.println("Constructor called");
+}
+@PostConstruct
+public void init() {
+System.out.println("Init called");
+}
+}
+
+Answer: Output will be - Constructor called
+                         Init called
+Constructor executes when Spring creates the bean object.@PostConstruct method runs after dependency injection and bean creation.

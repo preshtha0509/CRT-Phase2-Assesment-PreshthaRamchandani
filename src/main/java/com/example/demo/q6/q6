@@ -1,0 +1,7 @@
+(a)
+It extracts JWT token from the Authorization header.
+If token is valid, it authenticates the user and stores authentication in Spring Security Context.
+
+(b)
+incorrect line: String token = header.substring(6);
+corrected line: String token = header.substring(7); //"Bearer " contains 7 characters including space.

@@ -1,0 +1,7 @@
+(a) List<Student> findByCity(String city);
+
+(b) List<Student> findByNameAndCity(String name, String city);
+
+(c) List<Student> findByEmailContaining(String keyword);
+
+(d) long countByCity(String city);

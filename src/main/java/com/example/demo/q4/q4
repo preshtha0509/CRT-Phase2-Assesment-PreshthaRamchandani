@@ -1,0 +1,4 @@
+Answer : @Transactional
+
+If one database operation fails during transfer, all changes should rollback together.
+Without @Transactional, money may be deducted from one account but not added to the other, causing inconsistent data.

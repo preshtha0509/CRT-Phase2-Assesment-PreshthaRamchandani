@@ -1,0 +1,17 @@
+# API Gateway acts as a single entry point for all client requests.
+#Benefits: Centralized Routing, Security and Authentication Handling
+
+spring:
+  cloud:
+    gateway:
+      routes:
+
+        - id: order-service
+          uri: lb://order-service
+          predicates:
+            - Path=/api/orders/**
+
+        - id: user-service
+          uri: lb://user-service
+          predicates:
+            - Path=/api/users/**

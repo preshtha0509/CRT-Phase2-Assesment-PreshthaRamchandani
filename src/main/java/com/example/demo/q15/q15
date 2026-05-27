@@ -1,0 +1,14 @@
+Theory
+
+Service Discovery allows services to find each other dynamically without hardcoded IP addresses.
+
+Tool used:
+Netflix Eureka
+
+RestTemplate Bean:
+@Bean
+@LoadBalanced
+public RestTemplate restTemplate() {
+
+    return new RestTemplate();
+}

@@ -1,0 +1,8 @@
+Problem:
+N+1 Query Problem
+
+Problematic Line:
+System.out.println(o.getItems().size());
+
+Fix:
+@Query("SELECT o FROM Order o JOIN FETCH o.items")

@@ -1,0 +1,20 @@
+version: '3'
+
+services:
+
+  db:
+    image: postgres:15
+
+    environment:
+      POSTGRES_DB: mydb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+
+  app:
+    image: myapp:latest
+
+    ports:
+      - "8080:8080"
+
+    depends_on:
+      - db

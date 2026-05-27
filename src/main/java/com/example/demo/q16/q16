@@ -1,0 +1,12 @@
+Benefits:
+1. Scalability
+2. Independent Deployment
+3. Easy Maintenance
+
+Challenges:
+1. Communication Complexity
+2. Distributed System Complexity
+
+Eureka + API Gateway:
+Services register with Eureka.
+Gateway routes requests using service names.

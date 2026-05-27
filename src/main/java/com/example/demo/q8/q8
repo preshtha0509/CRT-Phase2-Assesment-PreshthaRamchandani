@@ -1,0 +1,9 @@
+N+1 Query Problem:
+One query fetches parent records and additional queries
+fetch child records repeatedly.
+
+Cause:
+Lazy Loading
+
+Fix:
+@Query("SELECT o FROM Order o JOIN FETCH o.items")

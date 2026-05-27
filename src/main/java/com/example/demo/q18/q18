@@ -1,0 +1,14 @@
+@Mock:
+Used in unit testing without Spring Context.
+
+@MockBean:
+Used with SpringBootTest to replace Spring beans.
+
+Example:
+
+@SpringBootTest
+public class TestClass {
+
+    @MockBean
+    private ProductService service;
+}
